@@ -4,7 +4,7 @@
 
 ### Setup
 
-* [Add to dependencies](Make-module.yaml)
+* [Add to dependencies](Add-to-dependencies)
 
 ### Using NeoBotCore
 
