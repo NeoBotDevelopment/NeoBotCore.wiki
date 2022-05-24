@@ -9,3 +9,4 @@
 ### Using NeoBotCore
 
 * [Make module.yaml](Make-module.yaml)
+* [Use DataStore](Use-DataStore)
