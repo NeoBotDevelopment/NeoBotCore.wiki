@@ -4,7 +4,6 @@ MavenやGradleを用いて依存関係にNeoBotCoreを追加することがで�
 **Gradle**
 ```gradle
 repositories {
-	maven { url 'https://m2.dv8tion.net/releases' }
 	maven { url 'https://jitpack.io' }
 }
 
@@ -16,11 +15,6 @@ dependencies {
 **Maven**
 ```xml
 <repositories>
-        <repository>
-            <id>dv8tion</id>
-            <name>m2-dv8tion</name>
-            <url>https://m2.dv8tion.net/releases</url>
-        </repository>
 	<repository>
 	    <id>jitpack.io</id>
 	    <url>https://jitpack.io</url>
