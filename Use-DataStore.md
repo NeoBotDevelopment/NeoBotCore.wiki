@@ -51,6 +51,7 @@ getLauncher().getDataStoreManager().getDataStore("SettingsStore").registerStoreD
 
 ```Java
 getLauncher().getDataStoreManager().getDataStore("SettingsStore").saveStoreData(guildId, "lang", "en_US");
+```
 
 
 ### 保存されたデータを取得する
