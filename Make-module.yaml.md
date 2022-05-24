@@ -6,6 +6,9 @@ version: 1.0.0
 authors: [NAFU_at]
 website: "https://toybox.nafuchoco.page/"
 main: "page.nafuchoco.samplemodule.Main"
+additionalIntents:
+  - GUILD_VOICE_STATES
+  - GUILD_MEMBERS
 ```
 
 対応している項目と内容は以下の通りです。
