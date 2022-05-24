@@ -2,7 +2,9 @@
 
 * [Home](Home)
 
-**Setup**
+### Setup
+
+* [Add to dependencies](Make-module.yaml)
 
 ### Using NeoBotCore
 
