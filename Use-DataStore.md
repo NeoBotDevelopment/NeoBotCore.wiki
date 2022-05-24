@@ -41,7 +41,8 @@ Camel Caseを使用した場合は内部的にSnake Caseに変換されます。
 
 DataStoreはギルドIDごとにデータを管理しています。  
 DataStoreにデータを保存するときは1度すべてのデータを保存する必要があります。  
-**データを保存するときはDataStoreを作成する時に指定した項目の順番で指定してください。**
+**データを保存するときはDataStoreを作成する時に指定した項目の順番で指定してください。  
+また、複数回初期化を実行しようとするとエラーが発生する事にも注意する必要があります。**
 
 ```Java
 getLauncher().getDataStoreManager().getDataStore("SettingsStore").registerStoreData(guildId, "ja_JP", true, "Welcome to my discord server!!");
